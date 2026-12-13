@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.xferidx.shamsia",
+    "sha256_cert_fingerprints": ["BB:31:E7:8A:C1:B3:46:5A:71:92:16:FA:3F:12:17:F4:78:56:55:62:6E:FA:6D:4D:EC:4B:E8:FD:FD:7C:8F:48"]
+  }
+}]
